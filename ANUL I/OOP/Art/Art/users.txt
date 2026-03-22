@@ -1,0 +1,2 @@
+Alice 1 collector
+Bob 2 admin

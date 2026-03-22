@@ -1,0 +1,7 @@
+title1 description1 accepted Jules 2 
+title2 description2 accepted Arthur 3 
+title3 description3 proposed Jules 2 
+title4 description4 accepted Maria 1 
+title5 desc5 accepted Bob 1 
+title6 desc6 accepted Arthur 1 
+title7 desc7 proposed Arthur 2 

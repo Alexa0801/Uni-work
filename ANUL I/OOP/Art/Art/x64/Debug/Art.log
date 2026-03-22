@@ -1,0 +1,9 @@
+﻿   Qt/MSBuild: 3.4.0.1
+   Qt: 6.9.0
+  Art.cpp
+  Item.cpp
+  Repo.cpp
+  User.cpp
+  main.cpp
+  moc_Art.cpp
+  Art.vcxproj -> E:\Facultate\OOP\Art\x64\Debug\Art.exe

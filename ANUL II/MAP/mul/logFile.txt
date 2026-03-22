@@ -1,0 +1,300 @@
+ProgramState: 
+ExecutionStack: 
+[int v; v = 2; print v]
+SymbolTable: 
+{}
+Out: 
+[]
+FileTable: 
+{}
+
+ProgramState: 
+ExecutionStack: 
+[v = 2; print v, int v]
+SymbolTable: 
+{}
+Out: 
+[]
+FileTable: 
+{}
+
+ProgramState: 
+ExecutionStack: 
+[v = 2; print v]
+SymbolTable: 
+{v=0}
+Out: 
+[]
+FileTable: 
+{}
+
+ProgramState: 
+ExecutionStack: 
+[print v, v = 2]
+SymbolTable: 
+{v=0}
+Out: 
+[]
+FileTable: 
+{}
+
+ProgramState: 
+ExecutionStack: 
+[print v]
+SymbolTable: 
+{v=2}
+Out: 
+[]
+FileTable: 
+{}
+
+ProgramState: 
+ExecutionStack: 
+[]
+SymbolTable: 
+{v=2}
+Out: 
+[2]
+FileTable: 
+{}
+
+ProgramState: 
+ExecutionStack: 
+[String varf; varf = test.in; OpenRFileStatement(varf); int varc; ReadFileStatement(varf, varc); print varc; ReadFileStatement(varf, varc); print varc; CloseRFileStatement(varf)]
+SymbolTable: 
+{}
+Out: 
+[]
+FileTable: 
+{}
+
+ProgramState: 
+ExecutionStack: 
+[varf = test.in; OpenRFileStatement(varf); int varc; ReadFileStatement(varf, varc); print varc; ReadFileStatement(varf, varc); print varc; CloseRFileStatement(varf), String varf]
+SymbolTable: 
+{}
+Out: 
+[]
+FileTable: 
+{}
+
+ProgramState: 
+ExecutionStack: 
+[varf = test.in; OpenRFileStatement(varf); int varc; ReadFileStatement(varf, varc); print varc; ReadFileStatement(varf, varc); print varc; CloseRFileStatement(varf)]
+SymbolTable: 
+{varf=}
+Out: 
+[]
+FileTable: 
+{}
+
+ProgramState: 
+ExecutionStack: 
+[OpenRFileStatement(varf); int varc; ReadFileStatement(varf, varc); print varc; ReadFileStatement(varf, varc); print varc; CloseRFileStatement(varf), varf = test.in]
+SymbolTable: 
+{varf=}
+Out: 
+[]
+FileTable: 
+{}
+
+ProgramState: 
+ExecutionStack: 
+[OpenRFileStatement(varf); int varc; ReadFileStatement(varf, varc); print varc; ReadFileStatement(varf, varc); print varc; CloseRFileStatement(varf)]
+SymbolTable: 
+{varf=test.in}
+Out: 
+[]
+FileTable: 
+{}
+
+ProgramState: 
+ExecutionStack: 
+[int varc; ReadFileStatement(varf, varc); print varc; ReadFileStatement(varf, varc); print varc; CloseRFileStatement(varf), OpenRFileStatement(varf)]
+SymbolTable: 
+{varf=test.in}
+Out: 
+[]
+FileTable: 
+{}
+
+ProgramState: 
+ExecutionStack: 
+[int varc; ReadFileStatement(varf, varc); print varc; ReadFileStatement(varf, varc); print varc; CloseRFileStatement(varf)]
+SymbolTable: 
+{varf=test.in}
+Out: 
+[]
+FileTable: 
+{test.in=java.io.BufferedReader@58372a00}
+
+ProgramState: 
+ExecutionStack: 
+[ReadFileStatement(varf, varc); print varc; ReadFileStatement(varf, varc); print varc; CloseRFileStatement(varf), int varc]
+SymbolTable: 
+{varf=test.in}
+Out: 
+[]
+FileTable: 
+{test.in=java.io.BufferedReader@58372a00}
+
+ProgramState: 
+ExecutionStack: 
+[ReadFileStatement(varf, varc); print varc; ReadFileStatement(varf, varc); print varc; CloseRFileStatement(varf)]
+SymbolTable: 
+{varf=test.in, varc=0}
+Out: 
+[]
+FileTable: 
+{test.in=java.io.BufferedReader@58372a00}
+
+ProgramState: 
+ExecutionStack: 
+[print varc; ReadFileStatement(varf, varc); print varc; CloseRFileStatement(varf), ReadFileStatement(varf, varc)]
+SymbolTable: 
+{varf=test.in, varc=0}
+Out: 
+[]
+FileTable: 
+{test.in=java.io.BufferedReader@58372a00}
+
+ProgramState: 
+ExecutionStack: 
+[print varc; ReadFileStatement(varf, varc); print varc; CloseRFileStatement(varf)]
+SymbolTable: 
+{varf=test.in, varc=15}
+Out: 
+[]
+FileTable: 
+{test.in=java.io.BufferedReader@58372a00}
+
+ProgramState: 
+ExecutionStack: 
+[ReadFileStatement(varf, varc); print varc; CloseRFileStatement(varf), print varc]
+SymbolTable: 
+{varf=test.in, varc=15}
+Out: 
+[]
+FileTable: 
+{test.in=java.io.BufferedReader@58372a00}
+
+ProgramState: 
+ExecutionStack: 
+[ReadFileStatement(varf, varc); print varc; CloseRFileStatement(varf)]
+SymbolTable: 
+{varf=test.in, varc=15}
+Out: 
+[15]
+FileTable: 
+{test.in=java.io.BufferedReader@58372a00}
+
+ProgramState: 
+ExecutionStack: 
+[print varc; CloseRFileStatement(varf), ReadFileStatement(varf, varc)]
+SymbolTable: 
+{varf=test.in, varc=15}
+Out: 
+[15]
+FileTable: 
+{test.in=java.io.BufferedReader@58372a00}
+
+ProgramState: 
+ExecutionStack: 
+[print varc; CloseRFileStatement(varf)]
+SymbolTable: 
+{varf=test.in, varc=50}
+Out: 
+[15]
+FileTable: 
+{test.in=java.io.BufferedReader@58372a00}
+
+ProgramState: 
+ExecutionStack: 
+[CloseRFileStatement(varf), print varc]
+SymbolTable: 
+{varf=test.in, varc=50}
+Out: 
+[15]
+FileTable: 
+{test.in=java.io.BufferedReader@58372a00}
+
+ProgramState: 
+ExecutionStack: 
+[CloseRFileStatement(varf)]
+SymbolTable: 
+{varf=test.in, varc=50}
+Out: 
+[15, 50]
+FileTable: 
+{test.in=java.io.BufferedReader@58372a00}
+
+ProgramState: 
+ExecutionStack: 
+[]
+SymbolTable: 
+{varf=test.in, varc=50}
+Out: 
+[15, 50]
+FileTable: 
+{}
+
+ProgramState: 
+ExecutionStack: 
+[int v; v = 2; print v]
+SymbolTable: 
+{}
+Out: 
+[]
+FileTable: 
+{}
+
+ProgramState: 
+ExecutionStack: 
+[v = 2; print v, int v]
+SymbolTable: 
+{}
+Out: 
+[]
+FileTable: 
+{}
+
+ProgramState: 
+ExecutionStack: 
+[v = 2; print v]
+SymbolTable: 
+{v=0}
+Out: 
+[]
+FileTable: 
+{}
+
+ProgramState: 
+ExecutionStack: 
+[print v, v = 2]
+SymbolTable: 
+{v=0}
+Out: 
+[]
+FileTable: 
+{}
+
+ProgramState: 
+ExecutionStack: 
+[print v]
+SymbolTable: 
+{v=2}
+Out: 
+[]
+FileTable: 
+{}
+
+ProgramState: 
+ExecutionStack: 
+[]
+SymbolTable: 
+{v=2}
+Out: 
+[2]
+FileTable: 
+{}
+

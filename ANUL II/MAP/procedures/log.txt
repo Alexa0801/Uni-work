@@ -1,0 +1,648 @@
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+sum([a, b]) {
+int v;
+ v = (a+b);
+ print v
+}
+product([a, b]) {
+int v;
+ v = (a*b);
+ print v
+};
+ int v;
+ v = 2;
+ int w;
+ w = 5;
+ call sum([(v*10), w]);
+ print v;
+ fork(call product([v, w]);
+ fork(call sum([v, w])))
+SymbolTable_1: 
+[]Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+product([a, b]) {
+int v;
+ v = (a*b);
+ print v
+};
+ int v;
+ v = 2;
+ int w;
+ w = 5;
+ call sum([(v*10), w]);
+ print v;
+ fork(call product([v, w]);
+ fork(call sum([v, w])))
+SymbolTable_1: 
+[]Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+product([a, b]) {
+int v;
+ v = (a*b);
+ print v
+}
+int v;
+ v = 2;
+ int w;
+ w = 5;
+ call sum([(v*10), w]);
+ print v;
+ fork(call product([v, w]);
+ fork(call sum([v, w])))
+SymbolTable_1: 
+[]Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+int v;
+ v = 2;
+ int w;
+ w = 5;
+ call sum([(v*10), w]);
+ print v;
+ fork(call product([v, w]);
+ fork(call sum([v, w])))
+SymbolTable_1: 
+[]Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+int v
+v = 2;
+ int w;
+ w = 5;
+ call sum([(v*10), w]);
+ print v;
+ fork(call product([v, w]);
+ fork(call sum([v, w])))
+SymbolTable_1: 
+[]Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = 2;
+ int w;
+ w = 5;
+ call sum([(v*10), w]);
+ print v;
+ fork(call product([v, w]);
+ fork(call sum([v, w])))
+SymbolTable_1: 
+[  v -> 0
+,   v -> 0
+]Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = 2
+int w;
+ w = 5;
+ call sum([(v*10), w]);
+ print v;
+ fork(call product([v, w]);
+ fork(call sum([v, w])))
+SymbolTable_1: 
+[  v -> 0
+,   v -> 0
+]Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+int w;
+ w = 5;
+ call sum([(v*10), w]);
+ print v;
+ fork(call product([v, w]);
+ fork(call sum([v, w])))
+SymbolTable_1: 
+[  v -> 2
+,   v -> 2
+]Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+int w
+w = 5;
+ call sum([(v*10), w]);
+ print v;
+ fork(call product([v, w]);
+ fork(call sum([v, w])))
+SymbolTable_1: 
+[  v -> 2
+,   v -> 2
+]Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+w = 5;
+ call sum([(v*10), w]);
+ print v;
+ fork(call product([v, w]);
+ fork(call sum([v, w])))
+SymbolTable_1: 
+[  v -> 2
+  w -> 0
+,   v -> 2
+  w -> 0
+,   v -> 2
+  w -> 0
+]Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+w = 5
+call sum([(v*10), w]);
+ print v;
+ fork(call product([v, w]);
+ fork(call sum([v, w])))
+SymbolTable_1: 
+[  v -> 2
+  w -> 0
+,   v -> 2
+  w -> 0
+,   v -> 2
+  w -> 0
+]Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+call sum([(v*10), w]);
+ print v;
+ fork(call product([v, w]);
+ fork(call sum([v, w])))
+SymbolTable_1: 
+[  v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+]Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+call sum([(v*10), w])
+print v;
+ fork(call product([v, w]);
+ fork(call sum([v, w])))
+SymbolTable_1: 
+[  v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+]Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+int v;
+ v = (a+b);
+ print v
+return
+print v;
+ fork(call product([v, w]);
+ fork(call sum([v, w])))
+SymbolTable_1: 
+[  v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   a -> 20
+  b -> 5
+]Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+int v
+v = (a+b);
+ print v
+return
+print v;
+ fork(call product([v, w]);
+ fork(call sum([v, w])))
+SymbolTable_1: 
+[  v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   a -> 20
+  b -> 5
+]Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = (a+b);
+ print v
+return
+print v;
+ fork(call product([v, w]);
+ fork(call sum([v, w])))
+SymbolTable_1: 
+[  v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   a -> 20
+  b -> 5
+  v -> 0
+,   a -> 20
+  b -> 5
+  v -> 0
+]Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = (a+b)
+print v
+return
+print v;
+ fork(call product([v, w]);
+ fork(call sum([v, w])))
+SymbolTable_1: 
+[  v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   a -> 20
+  b -> 5
+  v -> 0
+,   a -> 20
+  b -> 5
+  v -> 0
+]Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print v
+return
+print v;
+ fork(call product([v, w]);
+ fork(call sum([v, w])))
+SymbolTable_1: 
+[  v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   a -> 20
+  b -> 5
+  v -> 25
+,   a -> 20
+  b -> 5
+  v -> 25
+]Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+return
+print v;
+ fork(call product([v, w]);
+ fork(call sum([v, w])))
+SymbolTable_1: 
+[  v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   a -> 20
+  b -> 5
+  v -> 25
+,   a -> 20
+  b -> 5
+  v -> 25
+]Out: 
+  25
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print v;
+ fork(call product([v, w]);
+ fork(call sum([v, w])))
+SymbolTable_1: 
+[  v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   a -> 20
+  b -> 5
+  v -> 25
+]Out: 
+  25
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print v
+fork(call product([v, w]);
+ fork(call sum([v, w])))
+SymbolTable_1: 
+[  v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   a -> 20
+  b -> 5
+  v -> 25
+]Out: 
+  25
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+fork(call product([v, w]);
+ fork(call sum([v, w])))
+SymbolTable_1: 
+[  v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   a -> 20
+  b -> 5
+  v -> 25
+]Out: 
+  25
+  25
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+SymbolTable_1: 
+[  v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   a -> 20
+  b -> 5
+  v -> 25
+]Out: 
+  25
+  25
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+call product([v, w]);
+ fork(call sum([v, w]))
+SymbolTable_2: 
+[  v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   a -> 20
+  b -> 5
+  v -> 25
+]Out: 
+  25
+  25
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+call product([v, w])
+fork(call sum([v, w]))
+SymbolTable_2: 
+[  v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   a -> 20
+  b -> 5
+  v -> 25
+]Out: 
+  25
+  25
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+fork(call sum([v, w]))
+SymbolTable_2: 
+[  v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   a -> 20
+  b -> 5
+  v -> 25
+]Out: 
+  25
+  25
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+SymbolTable_2: 
+[  v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   a -> 20
+  b -> 5
+  v -> 25
+]Out: 
+  25
+  25
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+call sum([v, w])
+SymbolTable_3: 
+[  v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   a -> 20
+  b -> 5
+  v -> 25
+]Out: 
+  25
+  25
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+SymbolTable_3: 
+[  v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   v -> 2
+  w -> 5
+,   a -> 20
+  b -> 5
+  v -> 25
+]Out: 
+  25
+  25
+FileTable: 
+{}
+Heap: 
+
+

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<GridPane xmlns:fx="http://javafx.com/fxml/1"
+          fx:controller="gui.InterpreterController"
+          hgap="10" vgap="10">
+
+    <!-- Padding -->
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10"/>
+    </padding>
+
+    <!-- Columns -->
+    <columnConstraints>
+        <ColumnConstraints percentWidth="20" hgrow="ALWAYS"/>
+        <ColumnConstraints percentWidth="40" hgrow="ALWAYS"/>
+        <ColumnConstraints percentWidth="40" hgrow="ALWAYS"/>
+    </columnConstraints>
+
+    <!-- Rows -->
+    <rowConstraints>
+        <RowConstraints percentHeight="5"/>
+        <RowConstraints percentHeight="30" vgrow="ALWAYS"/>
+        <RowConstraints percentHeight="25" vgrow="ALWAYS"/>
+        <RowConstraints percentHeight="15" vgrow="ALWAYS"/>
+        <RowConstraints percentHeight="20" vgrow="ALWAYS"/>
+        <RowConstraints percentHeight="5"/>
+    </rowConstraints>
+
+
+    <!-- Number of Program States -->
+    <Label text="No. PrgStates:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+    <TextField fx:id="nrPrgStatesField"
+               editable="false"
+               GridPane.rowIndex="0" GridPane.columnIndex="1"
+               GridPane.columnSpan="2"/>
+
+    <!-- PrgState IDs -->
+    <Label text="PrgState IDs"
+           GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+    <ListView fx:id="prgIdListView"
+              GridPane.rowIndex="1" GridPane.columnIndex="0"
+              GridPane.vgrow="ALWAYS"/>
+
+    <!-- Heap -->
+    <VBox GridPane.rowIndex="1" GridPane.columnIndex="1" GridPane.vgrow="ALWAYS">
+        <Label text="Heap"/>
+        <TableView fx:id="heapTable" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="heapAddressCol" text="Address"/>
+                <TableColumn fx:id="heapValueCol" text="Value"/>
+            </columns>
+        </TableView>
+    </VBox>
+
+    <!-- Symbol Table -->
+    <VBox GridPane.rowIndex="1" GridPane.columnIndex="2" GridPane.vgrow="ALWAYS">
+        <Label text="Symbol Table"/>
+        <TableView fx:id="symTable" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="symVarCol" text="Variable"/>
+                <TableColumn fx:id="symValCol" text="Value"/>
+            </columns>
+        </TableView>
+    </VBox>
+
+    <!-- Execution Stack -->
+    <VBox GridPane.rowIndex="2" GridPane.columnIndex="0" GridPane.vgrow="ALWAYS">
+        <Label text="Execution Stack (top -> bottom)"/>
+        <ListView fx:id="exeStackView" VBox.vgrow="ALWAYS"/>
+    </VBox>
+
+    <!-- Output -->
+    <VBox GridPane.rowIndex="2" GridPane.columnIndex="1" GridPane.vgrow="ALWAYS">
+        <Label text="Output"/>
+        <ListView fx:id="outView" VBox.vgrow="ALWAYS"/>
+    </VBox>
+
+    <!-- File Table -->
+    <VBox GridPane.rowIndex="2" GridPane.columnIndex="2" GridPane.vgrow="ALWAYS">
+        <Label text="File Table"/>
+        <ListView fx:id="fileTableView" VBox.vgrow="ALWAYS"/>
+    </VBox>
+
+    <!-- Lock Table -->
+    <VBox GridPane.rowIndex="3" GridPane.columnIndex="0"
+          GridPane.columnSpan="3" GridPane.vgrow="ALWAYS">
+        <Label text="Lock Table"/>
+        <TableView fx:id="lockTableView" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="lockLocationCol" text="Location"/>
+                <TableColumn fx:id="lockValueCol" text="Value"/>
+            </columns>
+        </TableView>
+    </VBox>
+
+
+    <!-- State Log -->
+    <VBox GridPane.rowIndex="4" GridPane.columnIndex="0"
+          GridPane.columnSpan="3" GridPane.vgrow="ALWAYS">
+        <Label text="Program State Log"/>
+        <TextArea fx:id="stateOutput"
+                  editable="false"
+                  wrapText="true"
+                  VBox.vgrow="ALWAYS"/>
+    </VBox>
+
+
+
+    <!-- Run button -->
+    <Button text="Run one step"
+            onAction="#handleOneStep"
+            GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+
+</GridPane>

@@ -1,0 +1,284 @@
+----------------------ProgramState--------------------------------
+ID: 4
+ExecutionStack: 
+String varf
+varf = test.in;
+ OpenRFileStatement(varf);
+ int varc;
+ ReadFileStatement(varf, varc);
+ print varc;
+ ReadFileStatement(varf, varc);
+ print varc;
+ CloseRFileStatement(varf)
+SymbolTable: 
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 4
+ExecutionStack: 
+varf = test.in;
+ OpenRFileStatement(varf);
+ int varc;
+ ReadFileStatement(varf, varc);
+ print varc;
+ ReadFileStatement(varf, varc);
+ print varc;
+ CloseRFileStatement(varf)
+SymbolTable: 
+  varf -> 
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 4
+ExecutionStack: 
+varf = test.in
+OpenRFileStatement(varf);
+ int varc;
+ ReadFileStatement(varf, varc);
+ print varc;
+ ReadFileStatement(varf, varc);
+ print varc;
+ CloseRFileStatement(varf)
+SymbolTable: 
+  varf -> 
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 4
+ExecutionStack: 
+OpenRFileStatement(varf);
+ int varc;
+ ReadFileStatement(varf, varc);
+ print varc;
+ ReadFileStatement(varf, varc);
+ print varc;
+ CloseRFileStatement(varf)
+SymbolTable: 
+  varf -> test.in
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 4
+ExecutionStack: 
+OpenRFileStatement(varf)
+int varc;
+ ReadFileStatement(varf, varc);
+ print varc;
+ ReadFileStatement(varf, varc);
+ print varc;
+ CloseRFileStatement(varf)
+SymbolTable: 
+  varf -> test.in
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 4
+ExecutionStack: 
+int varc;
+ ReadFileStatement(varf, varc);
+ print varc;
+ ReadFileStatement(varf, varc);
+ print varc;
+ CloseRFileStatement(varf)
+SymbolTable: 
+  varf -> test.in
+Out: 
+FileTable: 
+{test.in=java.io.BufferedReader@1f17ae12}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 4
+ExecutionStack: 
+int varc
+ReadFileStatement(varf, varc);
+ print varc;
+ ReadFileStatement(varf, varc);
+ print varc;
+ CloseRFileStatement(varf)
+SymbolTable: 
+  varf -> test.in
+Out: 
+FileTable: 
+{test.in=java.io.BufferedReader@1f17ae12}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 4
+ExecutionStack: 
+ReadFileStatement(varf, varc);
+ print varc;
+ ReadFileStatement(varf, varc);
+ print varc;
+ CloseRFileStatement(varf)
+SymbolTable: 
+  varf -> test.in
+  varc -> 0
+Out: 
+FileTable: 
+{test.in=java.io.BufferedReader@1f17ae12}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 4
+ExecutionStack: 
+ReadFileStatement(varf, varc)
+print varc;
+ ReadFileStatement(varf, varc);
+ print varc;
+ CloseRFileStatement(varf)
+SymbolTable: 
+  varf -> test.in
+  varc -> 0
+Out: 
+FileTable: 
+{test.in=java.io.BufferedReader@1f17ae12}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 4
+ExecutionStack: 
+print varc;
+ ReadFileStatement(varf, varc);
+ print varc;
+ CloseRFileStatement(varf)
+SymbolTable: 
+  varf -> test.in
+  varc -> 15
+Out: 
+FileTable: 
+{test.in=java.io.BufferedReader@1f17ae12}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 4
+ExecutionStack: 
+print varc
+ReadFileStatement(varf, varc);
+ print varc;
+ CloseRFileStatement(varf)
+SymbolTable: 
+  varf -> test.in
+  varc -> 15
+Out: 
+FileTable: 
+{test.in=java.io.BufferedReader@1f17ae12}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 4
+ExecutionStack: 
+ReadFileStatement(varf, varc);
+ print varc;
+ CloseRFileStatement(varf)
+SymbolTable: 
+  varf -> test.in
+  varc -> 15
+Out: 
+  15
+FileTable: 
+{test.in=java.io.BufferedReader@1f17ae12}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 4
+ExecutionStack: 
+ReadFileStatement(varf, varc)
+print varc;
+ CloseRFileStatement(varf)
+SymbolTable: 
+  varf -> test.in
+  varc -> 15
+Out: 
+  15
+FileTable: 
+{test.in=java.io.BufferedReader@1f17ae12}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 4
+ExecutionStack: 
+print varc;
+ CloseRFileStatement(varf)
+SymbolTable: 
+  varf -> test.in
+  varc -> 50
+Out: 
+  15
+FileTable: 
+{test.in=java.io.BufferedReader@1f17ae12}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 4
+ExecutionStack: 
+print varc
+CloseRFileStatement(varf)
+SymbolTable: 
+  varf -> test.in
+  varc -> 50
+Out: 
+  15
+FileTable: 
+{test.in=java.io.BufferedReader@1f17ae12}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 4
+ExecutionStack: 
+CloseRFileStatement(varf)
+SymbolTable: 
+  varf -> test.in
+  varc -> 50
+Out: 
+  15
+  50
+FileTable: 
+{test.in=java.io.BufferedReader@1f17ae12}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 4
+ExecutionStack: 
+SymbolTable: 
+  varf -> test.in
+  varc -> 50
+Out: 
+  15
+  50
+FileTable: 
+{}
+Heap: 
+
+

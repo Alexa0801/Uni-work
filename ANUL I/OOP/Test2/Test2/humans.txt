@@ -1,0 +1,2 @@
+Person: USbirthday: 10, American: 1
+Family: No of members: 3, Americans: 1, USbirthday: 10

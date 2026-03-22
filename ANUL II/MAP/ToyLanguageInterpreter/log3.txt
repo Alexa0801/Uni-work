@@ -1,0 +1,143 @@
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+bool a
+int v;
+ a = true;
+ if a then: v = 2 else: v = 3;
+ print v
+SymbolTable: 
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+int v;
+ a = true;
+ if a then: v = 2 else: v = 3;
+ print v
+SymbolTable: 
+  a -> false
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+int v
+a = true;
+ if a then: v = 2 else: v = 3;
+ print v
+SymbolTable: 
+  a -> false
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+a = true;
+ if a then: v = 2 else: v = 3;
+ print v
+SymbolTable: 
+  a -> false
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+a = true
+if a then: v = 2 else: v = 3;
+ print v
+SymbolTable: 
+  a -> false
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+if a then: v = 2 else: v = 3;
+ print v
+SymbolTable: 
+  a -> true
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+if a then: v = 2 else: v = 3
+print v
+SymbolTable: 
+  a -> true
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+v = 2
+print v
+SymbolTable: 
+  a -> true
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+print v
+SymbolTable: 
+  a -> true
+  v -> 2
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+SymbolTable: 
+  a -> true
+  v -> 2
+Out: 
+  2
+FileTable: 
+{}
+Heap: 
+
+

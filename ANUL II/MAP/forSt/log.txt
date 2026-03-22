@@ -1,0 +1,3614 @@
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+Ref(int) a
+Ref(int) b;
+ int v;
+ new(a, 0);
+ new(b, 0);
+ writeHeap(a, 1);
+ writeHeap(b, 2);
+ v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+Ref(int) b;
+ int v;
+ new(a, 0);
+ new(b, 0);
+ writeHeap(a, 1);
+ writeHeap(b, 2);
+ v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (0, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+Ref(int) b
+int v;
+ new(a, 0);
+ new(b, 0);
+ writeHeap(a, 1);
+ writeHeap(b, 2);
+ v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (0, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+int v;
+ new(a, 0);
+ new(b, 0);
+ writeHeap(a, 1);
+ writeHeap(b, 2);
+ v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (0, int)
+  b -> (0, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+int v
+new(a, 0);
+ new(b, 0);
+ writeHeap(a, 1);
+ writeHeap(b, 2);
+ v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (0, int)
+  b -> (0, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+new(a, 0);
+ new(b, 0);
+ writeHeap(a, 1);
+ writeHeap(b, 2);
+ v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (0, int)
+  b -> (0, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+new(a, 0)
+new(b, 0);
+ writeHeap(a, 1);
+ writeHeap(b, 2);
+ v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (0, int)
+  b -> (0, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+new(b, 0);
+ writeHeap(a, 1);
+ writeHeap(b, 2);
+ v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (0, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->0
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+new(b, 0)
+writeHeap(a, 1);
+ writeHeap(b, 2);
+ v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (0, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->0
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+writeHeap(a, 1);
+ writeHeap(b, 2);
+ v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->0
+2->0
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+writeHeap(a, 1)
+writeHeap(b, 2);
+ v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->0
+2->0
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+writeHeap(b, 2);
+ v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+2->0
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+writeHeap(b, 2)
+v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+2->0
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+2->2
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = (readHeap(a)<readHeap(b)) ? 100 : 200
+print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+2->2
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+if (readHeap(a)<readHeap(b)) then: v = 100 else: v = 200
+print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+2->2
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = 100
+print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+2->2
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 100
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+2->2
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print v
+v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 100
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+2->2
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 100
+Out: 
+  100
+FileTable: 
+{}
+Heap: 
+1->1
+2->2
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200
+print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 100
+Out: 
+  100
+FileTable: 
+{}
+Heap: 
+1->1
+2->2
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+if ((readHeap(b)-2)>readHeap(a)) then: v = 100 else: v = 200
+print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 100
+Out: 
+  100
+FileTable: 
+{}
+Heap: 
+1->1
+2->2
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = 200
+print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 100
+Out: 
+  100
+FileTable: 
+{}
+Heap: 
+1->1
+2->2
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 200
+Out: 
+  100
+FileTable: 
+{}
+Heap: 
+1->1
+2->2
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 200
+Out: 
+  100
+  200
+FileTable: 
+{}
+Heap: 
+1->1
+2->2
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+Ref(int) a
+Ref(int) b;
+ int v;
+ new(a, 0);
+ new(b, 0);
+ writeHeap(a, 1);
+ writeHeap(b, 2);
+ v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+Ref(int) b;
+ int v;
+ new(a, 0);
+ new(b, 0);
+ writeHeap(a, 1);
+ writeHeap(b, 2);
+ v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (0, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+Ref(int) b
+int v;
+ new(a, 0);
+ new(b, 0);
+ writeHeap(a, 1);
+ writeHeap(b, 2);
+ v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (0, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+int v;
+ new(a, 0);
+ new(b, 0);
+ writeHeap(a, 1);
+ writeHeap(b, 2);
+ v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (0, int)
+  b -> (0, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+int v
+new(a, 0);
+ new(b, 0);
+ writeHeap(a, 1);
+ writeHeap(b, 2);
+ v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (0, int)
+  b -> (0, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+new(a, 0);
+ new(b, 0);
+ writeHeap(a, 1);
+ writeHeap(b, 2);
+ v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (0, int)
+  b -> (0, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+new(a, 0)
+new(b, 0);
+ writeHeap(a, 1);
+ writeHeap(b, 2);
+ v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (0, int)
+  b -> (0, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+new(b, 0);
+ writeHeap(a, 1);
+ writeHeap(b, 2);
+ v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (0, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->0
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+new(b, 0)
+writeHeap(a, 1);
+ writeHeap(b, 2);
+ v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (0, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->0
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+writeHeap(a, 1);
+ writeHeap(b, 2);
+ v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->0
+2->0
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+writeHeap(a, 1)
+writeHeap(b, 2);
+ v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->0
+2->0
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+writeHeap(b, 2);
+ v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+2->0
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+writeHeap(b, 2)
+v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+2->0
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = (readHeap(a)<readHeap(b)) ? 100 : 200;
+ print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+2->2
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = (readHeap(a)<readHeap(b)) ? 100 : 200
+print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+2->2
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+if (readHeap(a)<readHeap(b)) then: v = 100 else: v = 200
+print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+2->2
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = 100
+print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+2->2
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print v;
+ v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 100
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+2->2
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print v
+v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 100
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+2->2
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200;
+ print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 100
+Out: 
+  100
+FileTable: 
+{}
+Heap: 
+1->1
+2->2
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = ((readHeap(b)-2)>readHeap(a)) ? 100 : 200
+print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 100
+Out: 
+  100
+FileTable: 
+{}
+Heap: 
+1->1
+2->2
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+if ((readHeap(b)-2)>readHeap(a)) then: v = 100 else: v = 200
+print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 100
+Out: 
+  100
+FileTable: 
+{}
+Heap: 
+1->1
+2->2
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = 200
+print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 100
+Out: 
+  100
+FileTable: 
+{}
+Heap: 
+1->1
+2->2
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print v
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 200
+Out: 
+  100
+FileTable: 
+{}
+Heap: 
+1->1
+2->2
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+SymbolTable_1: 
+  a -> (1, int)
+  b -> (2, int)
+  v -> 200
+Out: 
+  100
+  200
+FileTable: 
+{}
+Heap: 
+1->1
+2->2
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+int v
+v = 20;
+ wait(10);
+ print (v*10)
+SymbolTable_1: 
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = 20;
+ wait(10);
+ print (v*10)
+SymbolTable_1: 
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = 20
+wait(10);
+ print (v*10)
+SymbolTable_1: 
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+wait(10);
+ print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+wait(10)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print 10;
+ wait(9)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print 10
+wait(9)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+wait(9)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print 9;
+ wait(8)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print 9
+wait(8)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+wait(8)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+  9
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print 8;
+ wait(7)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+  9
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print 8
+wait(7)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+  9
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+wait(7)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+  9
+  8
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print 7;
+ wait(6)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+  9
+  8
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print 7
+wait(6)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+  9
+  8
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+wait(6)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+  9
+  8
+  7
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print 6;
+ wait(5)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+  9
+  8
+  7
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print 6
+wait(5)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+  9
+  8
+  7
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+wait(5)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+  9
+  8
+  7
+  6
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print 5;
+ wait(4)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+  9
+  8
+  7
+  6
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print 5
+wait(4)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+  9
+  8
+  7
+  6
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+wait(4)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+  9
+  8
+  7
+  6
+  5
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print 4;
+ wait(3)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+  9
+  8
+  7
+  6
+  5
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print 4
+wait(3)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+  9
+  8
+  7
+  6
+  5
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+wait(3)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+  9
+  8
+  7
+  6
+  5
+  4
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print 3;
+ wait(2)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+  9
+  8
+  7
+  6
+  5
+  4
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print 3
+wait(2)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+  9
+  8
+  7
+  6
+  5
+  4
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+wait(2)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+  9
+  8
+  7
+  6
+  5
+  4
+  3
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print 2;
+ wait(1)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+  9
+  8
+  7
+  6
+  5
+  4
+  3
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print 2
+wait(1)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+  9
+  8
+  7
+  6
+  5
+  4
+  3
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+wait(1)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+  9
+  8
+  7
+  6
+  5
+  4
+  3
+  2
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print 1;
+ wait(0)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+  9
+  8
+  7
+  6
+  5
+  4
+  3
+  2
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print 1
+wait(0)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+  9
+  8
+  7
+  6
+  5
+  4
+  3
+  2
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+wait(0)
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+  9
+  8
+  7
+  6
+  5
+  4
+  3
+  2
+  1
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print (v*10)
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+  9
+  8
+  7
+  6
+  5
+  4
+  3
+  2
+  1
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+SymbolTable_1: 
+  v -> 20
+Out: 
+  10
+  9
+  8
+  7
+  6
+  5
+  4
+  3
+  2
+  1
+  200
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+int a
+int b;
+ int c;
+ a = 1;
+ b = 2;
+ c = 5;
+ switch((10*a)) case (b*c): print a;
+ print b case 10: print 100;
+ print 200 default: print 300;
+ print 300
+SymbolTable_1: 
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+int b;
+ int c;
+ a = 1;
+ b = 2;
+ c = 5;
+ switch((10*a)) case (b*c): print a;
+ print b case 10: print 100;
+ print 200 default: print 300;
+ print 300
+SymbolTable_1: 
+  a -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+int b
+int c;
+ a = 1;
+ b = 2;
+ c = 5;
+ switch((10*a)) case (b*c): print a;
+ print b case 10: print 100;
+ print 200 default: print 300;
+ print 300
+SymbolTable_1: 
+  a -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+int c;
+ a = 1;
+ b = 2;
+ c = 5;
+ switch((10*a)) case (b*c): print a;
+ print b case 10: print 100;
+ print 200 default: print 300;
+ print 300
+SymbolTable_1: 
+  a -> 0
+  b -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+int c
+a = 1;
+ b = 2;
+ c = 5;
+ switch((10*a)) case (b*c): print a;
+ print b case 10: print 100;
+ print 200 default: print 300;
+ print 300
+SymbolTable_1: 
+  a -> 0
+  b -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+a = 1;
+ b = 2;
+ c = 5;
+ switch((10*a)) case (b*c): print a;
+ print b case 10: print 100;
+ print 200 default: print 300;
+ print 300
+SymbolTable_1: 
+  a -> 0
+  b -> 0
+  c -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+a = 1
+b = 2;
+ c = 5;
+ switch((10*a)) case (b*c): print a;
+ print b case 10: print 100;
+ print 200 default: print 300;
+ print 300
+SymbolTable_1: 
+  a -> 0
+  b -> 0
+  c -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+b = 2;
+ c = 5;
+ switch((10*a)) case (b*c): print a;
+ print b case 10: print 100;
+ print 200 default: print 300;
+ print 300
+SymbolTable_1: 
+  a -> 1
+  b -> 0
+  c -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+b = 2
+c = 5;
+ switch((10*a)) case (b*c): print a;
+ print b case 10: print 100;
+ print 200 default: print 300;
+ print 300
+SymbolTable_1: 
+  a -> 1
+  b -> 0
+  c -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+c = 5;
+ switch((10*a)) case (b*c): print a;
+ print b case 10: print 100;
+ print 200 default: print 300;
+ print 300
+SymbolTable_1: 
+  a -> 1
+  b -> 2
+  c -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+c = 5
+switch((10*a)) case (b*c): print a;
+ print b case 10: print 100;
+ print 200 default: print 300;
+ print 300
+SymbolTable_1: 
+  a -> 1
+  b -> 2
+  c -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+switch((10*a)) case (b*c): print a;
+ print b case 10: print 100;
+ print 200 default: print 300;
+ print 300
+SymbolTable_1: 
+  a -> 1
+  b -> 2
+  c -> 5
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+switch((10*a)) case (b*c): print a;
+ print b case 10: print 100;
+ print 200 default: print 300
+print 300
+SymbolTable_1: 
+  a -> 1
+  b -> 2
+  c -> 5
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+if ((10*a)==(b*c)) then: print a;
+ print b else: if ((10*a)==10) then: print 100;
+ print 200 else: print 300
+print 300
+SymbolTable_1: 
+  a -> 1
+  b -> 2
+  c -> 5
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print a;
+ print b
+print 300
+SymbolTable_1: 
+  a -> 1
+  b -> 2
+  c -> 5
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print a
+print b
+print 300
+SymbolTable_1: 
+  a -> 1
+  b -> 2
+  c -> 5
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print b
+print 300
+SymbolTable_1: 
+  a -> 1
+  b -> 2
+  c -> 5
+Out: 
+  1
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print 300
+SymbolTable_1: 
+  a -> 1
+  b -> 2
+  c -> 5
+Out: 
+  1
+  2
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+SymbolTable_1: 
+  a -> 1
+  b -> 2
+  c -> 5
+Out: 
+  1
+  2
+  300
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+int a
+int b;
+ int c;
+ a = 1;
+ b = 2;
+ c = 5;
+ (switch (10*a)
+(case (b*c): print a;
+ print b)
+(case 10: print 100;
+ print 200)
+(default: print 300));
+ print 300
+SymbolTable_1: 
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+int b;
+ int c;
+ a = 1;
+ b = 2;
+ c = 5;
+ (switch (10*a)
+(case (b*c): print a;
+ print b)
+(case 10: print 100;
+ print 200)
+(default: print 300));
+ print 300
+SymbolTable_1: 
+  a -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+int b
+int c;
+ a = 1;
+ b = 2;
+ c = 5;
+ (switch (10*a)
+(case (b*c): print a;
+ print b)
+(case 10: print 100;
+ print 200)
+(default: print 300));
+ print 300
+SymbolTable_1: 
+  a -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+int c;
+ a = 1;
+ b = 2;
+ c = 5;
+ (switch (10*a)
+(case (b*c): print a;
+ print b)
+(case 10: print 100;
+ print 200)
+(default: print 300));
+ print 300
+SymbolTable_1: 
+  a -> 0
+  b -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+int c
+a = 1;
+ b = 2;
+ c = 5;
+ (switch (10*a)
+(case (b*c): print a;
+ print b)
+(case 10: print 100;
+ print 200)
+(default: print 300));
+ print 300
+SymbolTable_1: 
+  a -> 0
+  b -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+a = 1;
+ b = 2;
+ c = 5;
+ (switch (10*a)
+(case (b*c): print a;
+ print b)
+(case 10: print 100;
+ print 200)
+(default: print 300));
+ print 300
+SymbolTable_1: 
+  a -> 0
+  b -> 0
+  c -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+a = 1
+b = 2;
+ c = 5;
+ (switch (10*a)
+(case (b*c): print a;
+ print b)
+(case 10: print 100;
+ print 200)
+(default: print 300));
+ print 300
+SymbolTable_1: 
+  a -> 0
+  b -> 0
+  c -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+b = 2;
+ c = 5;
+ (switch (10*a)
+(case (b*c): print a;
+ print b)
+(case 10: print 100;
+ print 200)
+(default: print 300));
+ print 300
+SymbolTable_1: 
+  a -> 1
+  b -> 0
+  c -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+b = 2
+c = 5;
+ (switch (10*a)
+(case (b*c): print a;
+ print b)
+(case 10: print 100;
+ print 200)
+(default: print 300));
+ print 300
+SymbolTable_1: 
+  a -> 1
+  b -> 0
+  c -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+c = 5;
+ (switch (10*a)
+(case (b*c): print a;
+ print b)
+(case 10: print 100;
+ print 200)
+(default: print 300));
+ print 300
+SymbolTable_1: 
+  a -> 1
+  b -> 2
+  c -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+c = 5
+(switch (10*a)
+(case (b*c): print a;
+ print b)
+(case 10: print 100;
+ print 200)
+(default: print 300));
+ print 300
+SymbolTable_1: 
+  a -> 1
+  b -> 2
+  c -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+(switch (10*a)
+(case (b*c): print a;
+ print b)
+(case 10: print 100;
+ print 200)
+(default: print 300));
+ print 300
+SymbolTable_1: 
+  a -> 1
+  b -> 2
+  c -> 5
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+(switch (10*a)
+(case (b*c): print a;
+ print b)
+(case 10: print 100;
+ print 200)
+(default: print 300))
+print 300
+SymbolTable_1: 
+  a -> 1
+  b -> 2
+  c -> 5
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+if ((10*a)==(b*c)) then: print a;
+ print b else: if ((10*a)==10) then: print 100;
+ print 200 else: print 300
+print 300
+SymbolTable_1: 
+  a -> 1
+  b -> 2
+  c -> 5
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print a;
+ print b
+print 300
+SymbolTable_1: 
+  a -> 1
+  b -> 2
+  c -> 5
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print a
+print b
+print 300
+SymbolTable_1: 
+  a -> 1
+  b -> 2
+  c -> 5
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print b
+print 300
+SymbolTable_1: 
+  a -> 1
+  b -> 2
+  c -> 5
+Out: 
+  1
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print 300
+SymbolTable_1: 
+  a -> 1
+  b -> 2
+  c -> 5
+Out: 
+  1
+  2
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+SymbolTable_1: 
+  a -> 1
+  b -> 2
+  c -> 5
+Out: 
+  1
+  2
+  300
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+int v
+v = 0;
+ while ((v<3)) execute {fork(print v;
+ v = (v+1));
+ v = (v+1)};
+ sleep(5);
+ print (10*v)
+SymbolTable_1: 
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = 0;
+ while ((v<3)) execute {fork(print v;
+ v = (v+1));
+ v = (v+1)};
+ sleep(5);
+ print (10*v)
+SymbolTable_1: 
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = 0
+while ((v<3)) execute {fork(print v;
+ v = (v+1));
+ v = (v+1)};
+ sleep(5);
+ print (10*v)
+SymbolTable_1: 
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+while ((v<3)) execute {fork(print v;
+ v = (v+1));
+ v = (v+1)};
+ sleep(5);
+ print (10*v)
+SymbolTable_1: 
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+while ((v<3)) execute {fork(print v;
+ v = (v+1));
+ v = (v+1)}
+sleep(5);
+ print (10*v)
+SymbolTable_1: 
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+fork(print v;
+ v = (v+1));
+ v = (v+1)
+while ((v<3)) execute {fork(print v;
+ v = (v+1));
+ v = (v+1)}
+sleep(5);
+ print (10*v)
+SymbolTable_1: 
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+fork(print v;
+ v = (v+1))
+v = (v+1)
+while ((v<3)) execute {fork(print v;
+ v = (v+1));
+ v = (v+1)}
+sleep(5);
+ print (10*v)
+SymbolTable_1: 
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = (v+1)
+while ((v<3)) execute {fork(print v;
+ v = (v+1));
+ v = (v+1)}
+sleep(5);
+ print (10*v)
+SymbolTable_1: 
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+print v;
+ v = (v+1)
+SymbolTable_2: 
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+while ((v<3)) execute {fork(print v;
+ v = (v+1));
+ v = (v+1)}
+sleep(5);
+ print (10*v)
+SymbolTable_1: 
+  v -> 1
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+print v
+v = (v+1)
+SymbolTable_2: 
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+fork(print v;
+ v = (v+1));
+ v = (v+1)
+while ((v<3)) execute {fork(print v;
+ v = (v+1));
+ v = (v+1)}
+sleep(5);
+ print (10*v)
+SymbolTable_1: 
+  v -> 1
+Out: 
+  0
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+v = (v+1)
+SymbolTable_2: 
+  v -> 0
+Out: 
+  0
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+fork(print v;
+ v = (v+1))
+v = (v+1)
+while ((v<3)) execute {fork(print v;
+ v = (v+1));
+ v = (v+1)}
+sleep(5);
+ print (10*v)
+SymbolTable_1: 
+  v -> 1
+Out: 
+  0
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+SymbolTable_2: 
+  v -> 1
+Out: 
+  0
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = (v+1)
+while ((v<3)) execute {fork(print v;
+ v = (v+1));
+ v = (v+1)}
+sleep(5);
+ print (10*v)
+SymbolTable_1: 
+  v -> 1
+Out: 
+  0
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+print v;
+ v = (v+1)
+SymbolTable_3: 
+  v -> 1
+Out: 
+  0
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+while ((v<3)) execute {fork(print v;
+ v = (v+1));
+ v = (v+1)}
+sleep(5);
+ print (10*v)
+SymbolTable_1: 
+  v -> 2
+Out: 
+  0
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+print v
+v = (v+1)
+SymbolTable_3: 
+  v -> 1
+Out: 
+  0
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+fork(print v;
+ v = (v+1));
+ v = (v+1)
+while ((v<3)) execute {fork(print v;
+ v = (v+1));
+ v = (v+1)}
+sleep(5);
+ print (10*v)
+SymbolTable_1: 
+  v -> 2
+Out: 
+  0
+  1
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+v = (v+1)
+SymbolTable_3: 
+  v -> 1
+Out: 
+  0
+  1
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+fork(print v;
+ v = (v+1))
+v = (v+1)
+while ((v<3)) execute {fork(print v;
+ v = (v+1));
+ v = (v+1)}
+sleep(5);
+ print (10*v)
+SymbolTable_1: 
+  v -> 2
+Out: 
+  0
+  1
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+SymbolTable_3: 
+  v -> 2
+Out: 
+  0
+  1
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = (v+1)
+while ((v<3)) execute {fork(print v;
+ v = (v+1));
+ v = (v+1)}
+sleep(5);
+ print (10*v)
+SymbolTable_1: 
+  v -> 2
+Out: 
+  0
+  1
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 4
+ExecutionStack: 
+print v;
+ v = (v+1)
+SymbolTable_4: 
+  v -> 2
+Out: 
+  0
+  1
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+while ((v<3)) execute {fork(print v;
+ v = (v+1));
+ v = (v+1)}
+sleep(5);
+ print (10*v)
+SymbolTable_1: 
+  v -> 3
+Out: 
+  0
+  1
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 4
+ExecutionStack: 
+print v
+v = (v+1)
+SymbolTable_4: 
+  v -> 2
+Out: 
+  0
+  1
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+sleep(5);
+ print (10*v)
+SymbolTable_1: 
+  v -> 3
+Out: 
+  0
+  1
+  2
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 4
+ExecutionStack: 
+v = (v+1)
+SymbolTable_4: 
+  v -> 2
+Out: 
+  0
+  1
+  2
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+sleep(5)
+print (10*v)
+SymbolTable_1: 
+  v -> 3
+Out: 
+  0
+  1
+  2
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 4
+ExecutionStack: 
+SymbolTable_4: 
+  v -> 3
+Out: 
+  0
+  1
+  2
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+sleep(4)
+print (10*v)
+SymbolTable_1: 
+  v -> 3
+Out: 
+  0
+  1
+  2
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+sleep(3)
+print (10*v)
+SymbolTable_1: 
+  v -> 3
+Out: 
+  0
+  1
+  2
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+sleep(2)
+print (10*v)
+SymbolTable_1: 
+  v -> 3
+Out: 
+  0
+  1
+  2
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+sleep(1)
+print (10*v)
+SymbolTable_1: 
+  v -> 3
+Out: 
+  0
+  1
+  2
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+sleep(0)
+print (10*v)
+SymbolTable_1: 
+  v -> 3
+Out: 
+  0
+  1
+  2
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print (10*v)
+SymbolTable_1: 
+  v -> 3
+Out: 
+  0
+  1
+  2
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+SymbolTable_1: 
+  v -> 3
+Out: 
+  0
+  1
+  2
+  30
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+Ref(int) a
+new(a, 20);
+ for(v = 0; v < 3; v = v + 1) { fork(print v;
+ v = (v*readHeap(a))) };
+ print readHeap(a)
+SymbolTable_1: 
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+new(a, 20);
+ for(v = 0; v < 3; v = v + 1) { fork(print v;
+ v = (v*readHeap(a))) };
+ print readHeap(a)
+SymbolTable_1: 
+  a -> (0, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+new(a, 20)
+for(v = 0; v < 3; v = v + 1) { fork(print v;
+ v = (v*readHeap(a))) };
+ print readHeap(a)
+SymbolTable_1: 
+  a -> (0, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+for(v = 0; v < 3; v = v + 1) { fork(print v;
+ v = (v*readHeap(a))) };
+ print readHeap(a)
+SymbolTable_1: 
+  a -> (1, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+for(v = 0; v < 3; v = v + 1) { fork(print v;
+ v = (v*readHeap(a))) }
+print readHeap(a)
+SymbolTable_1: 
+  a -> (1, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+int v;
+ v = 0;
+ while ((v<3)) execute {fork(print v;
+ v = (v*readHeap(a)));
+ v = (v+1)}
+print readHeap(a)
+SymbolTable_1: 
+  a -> (1, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+int v
+v = 0;
+ while ((v<3)) execute {fork(print v;
+ v = (v*readHeap(a)));
+ v = (v+1)}
+print readHeap(a)
+SymbolTable_1: 
+  a -> (1, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = 0;
+ while ((v<3)) execute {fork(print v;
+ v = (v*readHeap(a)));
+ v = (v+1)}
+print readHeap(a)
+SymbolTable_1: 
+  a -> (1, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = 0
+while ((v<3)) execute {fork(print v;
+ v = (v*readHeap(a)));
+ v = (v+1)}
+print readHeap(a)
+SymbolTable_1: 
+  a -> (1, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+while ((v<3)) execute {fork(print v;
+ v = (v*readHeap(a)));
+ v = (v+1)}
+print readHeap(a)
+SymbolTable_1: 
+  a -> (1, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+fork(print v;
+ v = (v*readHeap(a)));
+ v = (v+1)
+while ((v<3)) execute {fork(print v;
+ v = (v*readHeap(a)));
+ v = (v+1)}
+print readHeap(a)
+SymbolTable_1: 
+  a -> (1, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+fork(print v;
+ v = (v*readHeap(a)))
+v = (v+1)
+while ((v<3)) execute {fork(print v;
+ v = (v*readHeap(a)));
+ v = (v+1)}
+print readHeap(a)
+SymbolTable_1: 
+  a -> (1, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = (v+1)
+while ((v<3)) execute {fork(print v;
+ v = (v*readHeap(a)));
+ v = (v+1)}
+print readHeap(a)
+SymbolTable_1: 
+  a -> (1, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+print v;
+ v = (v*readHeap(a))
+SymbolTable_2: 
+  a -> (1, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+while ((v<3)) execute {fork(print v;
+ v = (v*readHeap(a)));
+ v = (v+1)}
+print readHeap(a)
+SymbolTable_1: 
+  a -> (1, int)
+  v -> 1
+Out: 
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+print v
+v = (v*readHeap(a))
+SymbolTable_2: 
+  a -> (1, int)
+  v -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+fork(print v;
+ v = (v*readHeap(a)));
+ v = (v+1)
+while ((v<3)) execute {fork(print v;
+ v = (v*readHeap(a)));
+ v = (v+1)}
+print readHeap(a)
+SymbolTable_1: 
+  a -> (1, int)
+  v -> 1
+Out: 
+  0
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+v = (v*readHeap(a))
+SymbolTable_2: 
+  a -> (1, int)
+  v -> 0
+Out: 
+  0
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+fork(print v;
+ v = (v*readHeap(a)))
+v = (v+1)
+while ((v<3)) execute {fork(print v;
+ v = (v*readHeap(a)));
+ v = (v+1)}
+print readHeap(a)
+SymbolTable_1: 
+  a -> (1, int)
+  v -> 1
+Out: 
+  0
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+SymbolTable_2: 
+  a -> (1, int)
+  v -> 0
+Out: 
+  0
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = (v+1)
+while ((v<3)) execute {fork(print v;
+ v = (v*readHeap(a)));
+ v = (v+1)}
+print readHeap(a)
+SymbolTable_1: 
+  a -> (1, int)
+  v -> 1
+Out: 
+  0
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+print v;
+ v = (v*readHeap(a))
+SymbolTable_3: 
+  a -> (1, int)
+  v -> 1
+Out: 
+  0
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+while ((v<3)) execute {fork(print v;
+ v = (v*readHeap(a)));
+ v = (v+1)}
+print readHeap(a)
+SymbolTable_1: 
+  a -> (1, int)
+  v -> 2
+Out: 
+  0
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+print v
+v = (v*readHeap(a))
+SymbolTable_3: 
+  a -> (1, int)
+  v -> 1
+Out: 
+  0
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+fork(print v;
+ v = (v*readHeap(a)));
+ v = (v+1)
+while ((v<3)) execute {fork(print v;
+ v = (v*readHeap(a)));
+ v = (v+1)}
+print readHeap(a)
+SymbolTable_1: 
+  a -> (1, int)
+  v -> 2
+Out: 
+  0
+  1
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+v = (v*readHeap(a))
+SymbolTable_3: 
+  a -> (1, int)
+  v -> 1
+Out: 
+  0
+  1
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+fork(print v;
+ v = (v*readHeap(a)))
+v = (v+1)
+while ((v<3)) execute {fork(print v;
+ v = (v*readHeap(a)));
+ v = (v+1)}
+print readHeap(a)
+SymbolTable_1: 
+  a -> (1, int)
+  v -> 2
+Out: 
+  0
+  1
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+SymbolTable_3: 
+  a -> (1, int)
+  v -> 20
+Out: 
+  0
+  1
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+v = (v+1)
+while ((v<3)) execute {fork(print v;
+ v = (v*readHeap(a)));
+ v = (v+1)}
+print readHeap(a)
+SymbolTable_1: 
+  a -> (1, int)
+  v -> 2
+Out: 
+  0
+  1
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 4
+ExecutionStack: 
+print v;
+ v = (v*readHeap(a))
+SymbolTable_4: 
+  a -> (1, int)
+  v -> 2
+Out: 
+  0
+  1
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+while ((v<3)) execute {fork(print v;
+ v = (v*readHeap(a)));
+ v = (v+1)}
+print readHeap(a)
+SymbolTable_1: 
+  a -> (1, int)
+  v -> 3
+Out: 
+  0
+  1
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 4
+ExecutionStack: 
+print v
+v = (v*readHeap(a))
+SymbolTable_4: 
+  a -> (1, int)
+  v -> 2
+Out: 
+  0
+  1
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print readHeap(a)
+SymbolTable_1: 
+  a -> (1, int)
+  v -> 3
+Out: 
+  0
+  1
+  2
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 4
+ExecutionStack: 
+v = (v*readHeap(a))
+SymbolTable_4: 
+  a -> (1, int)
+  v -> 2
+Out: 
+  0
+  1
+  2
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+SymbolTable_1: 
+  a -> (1, int)
+  v -> 3
+Out: 
+  0
+  1
+  2
+  20
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 4
+ExecutionStack: 
+SymbolTable_4: 
+  a -> (1, int)
+  v -> 40
+Out: 
+  0
+  1
+  2
+  20
+FileTable: 
+{}
+Heap: 
+1->20
+
+

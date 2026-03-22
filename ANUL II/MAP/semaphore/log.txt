@@ -1,0 +1,961 @@
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+Ref(int) v1
+int cnt;
+ new(v1, 1);
+ createSemaphore(cnt, readHeap(v1));
+ fork(acquire(cnt);
+ writeHeap(v1, (readHeap(v1)*10));
+ print readHeap(v1);
+ release(cnt));
+ fork(acquire(cnt);
+ writeHeap(v1, (readHeap(v1)*10));
+ writeHeap(v1, (readHeap(v1)*2));
+ print readHeap(v1);
+ release(cnt));
+ acquire(cnt);
+ print (readHeap(v1)-1);
+ release(cnt)
+SymbolTable_1: 
+Out: 
+FileTable: 
+{}
+Heap: 
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+int cnt;
+ new(v1, 1);
+ createSemaphore(cnt, readHeap(v1));
+ fork(acquire(cnt);
+ writeHeap(v1, (readHeap(v1)*10));
+ print readHeap(v1);
+ release(cnt));
+ fork(acquire(cnt);
+ writeHeap(v1, (readHeap(v1)*10));
+ writeHeap(v1, (readHeap(v1)*2));
+ print readHeap(v1);
+ release(cnt));
+ acquire(cnt);
+ print (readHeap(v1)-1);
+ release(cnt)
+SymbolTable_1: 
+  v1 -> (0, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+int cnt
+new(v1, 1);
+ createSemaphore(cnt, readHeap(v1));
+ fork(acquire(cnt);
+ writeHeap(v1, (readHeap(v1)*10));
+ print readHeap(v1);
+ release(cnt));
+ fork(acquire(cnt);
+ writeHeap(v1, (readHeap(v1)*10));
+ writeHeap(v1, (readHeap(v1)*2));
+ print readHeap(v1);
+ release(cnt));
+ acquire(cnt);
+ print (readHeap(v1)-1);
+ release(cnt)
+SymbolTable_1: 
+  v1 -> (0, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+new(v1, 1);
+ createSemaphore(cnt, readHeap(v1));
+ fork(acquire(cnt);
+ writeHeap(v1, (readHeap(v1)*10));
+ print readHeap(v1);
+ release(cnt));
+ fork(acquire(cnt);
+ writeHeap(v1, (readHeap(v1)*10));
+ writeHeap(v1, (readHeap(v1)*2));
+ print readHeap(v1);
+ release(cnt));
+ acquire(cnt);
+ print (readHeap(v1)-1);
+ release(cnt)
+SymbolTable_1: 
+  cnt -> 0
+  v1 -> (0, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+new(v1, 1)
+createSemaphore(cnt, readHeap(v1));
+ fork(acquire(cnt);
+ writeHeap(v1, (readHeap(v1)*10));
+ print readHeap(v1);
+ release(cnt));
+ fork(acquire(cnt);
+ writeHeap(v1, (readHeap(v1)*10));
+ writeHeap(v1, (readHeap(v1)*2));
+ print readHeap(v1);
+ release(cnt));
+ acquire(cnt);
+ print (readHeap(v1)-1);
+ release(cnt)
+SymbolTable_1: 
+  cnt -> 0
+  v1 -> (0, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+createSemaphore(cnt, readHeap(v1));
+ fork(acquire(cnt);
+ writeHeap(v1, (readHeap(v1)*10));
+ print readHeap(v1);
+ release(cnt));
+ fork(acquire(cnt);
+ writeHeap(v1, (readHeap(v1)*10));
+ writeHeap(v1, (readHeap(v1)*2));
+ print readHeap(v1);
+ release(cnt));
+ acquire(cnt);
+ print (readHeap(v1)-1);
+ release(cnt)
+SymbolTable_1: 
+  cnt -> 0
+  v1 -> (1, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+createSemaphore(cnt, readHeap(v1))
+fork(acquire(cnt);
+ writeHeap(v1, (readHeap(v1)*10));
+ print readHeap(v1);
+ release(cnt));
+ fork(acquire(cnt);
+ writeHeap(v1, (readHeap(v1)*10));
+ writeHeap(v1, (readHeap(v1)*2));
+ print readHeap(v1);
+ release(cnt));
+ acquire(cnt);
+ print (readHeap(v1)-1);
+ release(cnt)
+SymbolTable_1: 
+  cnt -> 0
+  v1 -> (1, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+fork(acquire(cnt);
+ writeHeap(v1, (readHeap(v1)*10));
+ print readHeap(v1);
+ release(cnt));
+ fork(acquire(cnt);
+ writeHeap(v1, (readHeap(v1)*10));
+ writeHeap(v1, (readHeap(v1)*2));
+ print readHeap(v1);
+ release(cnt));
+ acquire(cnt);
+ print (readHeap(v1)-1);
+ release(cnt)
+SymbolTable_1: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+fork(acquire(cnt);
+ writeHeap(v1, (readHeap(v1)*10));
+ print readHeap(v1);
+ release(cnt))
+fork(acquire(cnt);
+ writeHeap(v1, (readHeap(v1)*10));
+ writeHeap(v1, (readHeap(v1)*2));
+ print readHeap(v1);
+ release(cnt));
+ acquire(cnt);
+ print (readHeap(v1)-1);
+ release(cnt)
+SymbolTable_1: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+fork(acquire(cnt);
+ writeHeap(v1, (readHeap(v1)*10));
+ writeHeap(v1, (readHeap(v1)*2));
+ print readHeap(v1);
+ release(cnt));
+ acquire(cnt);
+ print (readHeap(v1)-1);
+ release(cnt)
+SymbolTable_1: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+acquire(cnt);
+ writeHeap(v1, (readHeap(v1)*10));
+ print readHeap(v1);
+ release(cnt)
+SymbolTable_2: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+fork(acquire(cnt);
+ writeHeap(v1, (readHeap(v1)*10));
+ writeHeap(v1, (readHeap(v1)*2));
+ print readHeap(v1);
+ release(cnt))
+acquire(cnt);
+ print (readHeap(v1)-1);
+ release(cnt)
+SymbolTable_1: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+acquire(cnt)
+writeHeap(v1, (readHeap(v1)*10));
+ print readHeap(v1);
+ release(cnt)
+SymbolTable_2: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+acquire(cnt);
+ print (readHeap(v1)-1);
+ release(cnt)
+SymbolTable_1: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+writeHeap(v1, (readHeap(v1)*10));
+ print readHeap(v1);
+ release(cnt)
+SymbolTable_2: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+acquire(cnt);
+ writeHeap(v1, (readHeap(v1)*10));
+ writeHeap(v1, (readHeap(v1)*2));
+ print readHeap(v1);
+ release(cnt)
+SymbolTable_3: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+acquire(cnt)
+print (readHeap(v1)-1);
+ release(cnt)
+SymbolTable_1: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+writeHeap(v1, (readHeap(v1)*10))
+print readHeap(v1);
+ release(cnt)
+SymbolTable_2: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+acquire(cnt)
+writeHeap(v1, (readHeap(v1)*10));
+ writeHeap(v1, (readHeap(v1)*2));
+ print readHeap(v1);
+ release(cnt)
+SymbolTable_3: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+1->1
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+acquire(cnt)
+print (readHeap(v1)-1);
+ release(cnt)
+SymbolTable_1: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+1->10
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+print readHeap(v1);
+ release(cnt)
+SymbolTable_2: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+1->10
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+acquire(cnt)
+writeHeap(v1, (readHeap(v1)*10));
+ writeHeap(v1, (readHeap(v1)*2));
+ print readHeap(v1);
+ release(cnt)
+SymbolTable_3: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+1->10
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+acquire(cnt)
+print (readHeap(v1)-1);
+ release(cnt)
+SymbolTable_1: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+1->10
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+print readHeap(v1)
+release(cnt)
+SymbolTable_2: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+1->10
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+acquire(cnt)
+writeHeap(v1, (readHeap(v1)*10));
+ writeHeap(v1, (readHeap(v1)*2));
+ print readHeap(v1);
+ release(cnt)
+SymbolTable_3: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+1->10
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+acquire(cnt)
+print (readHeap(v1)-1);
+ release(cnt)
+SymbolTable_1: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+  10
+FileTable: 
+{}
+Heap: 
+1->10
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+release(cnt)
+SymbolTable_2: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+  10
+FileTable: 
+{}
+Heap: 
+1->10
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+acquire(cnt)
+writeHeap(v1, (readHeap(v1)*10));
+ writeHeap(v1, (readHeap(v1)*2));
+ print readHeap(v1);
+ release(cnt)
+SymbolTable_3: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+  10
+FileTable: 
+{}
+Heap: 
+1->10
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+acquire(cnt)
+print (readHeap(v1)-1);
+ release(cnt)
+SymbolTable_1: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+  10
+FileTable: 
+{}
+Heap: 
+1->10
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+SymbolTable_2: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+  10
+FileTable: 
+{}
+Heap: 
+1->10
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+acquire(cnt)
+writeHeap(v1, (readHeap(v1)*10));
+ writeHeap(v1, (readHeap(v1)*2));
+ print readHeap(v1);
+ release(cnt)
+SymbolTable_3: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+  10
+FileTable: 
+{}
+Heap: 
+1->10
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print (readHeap(v1)-1);
+ release(cnt)
+SymbolTable_1: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+  10
+FileTable: 
+{}
+Heap: 
+1->10
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+acquire(cnt)
+writeHeap(v1, (readHeap(v1)*10));
+ writeHeap(v1, (readHeap(v1)*2));
+ print readHeap(v1);
+ release(cnt)
+SymbolTable_3: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+  10
+FileTable: 
+{}
+Heap: 
+1->10
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+print (readHeap(v1)-1)
+release(cnt)
+SymbolTable_1: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+  10
+FileTable: 
+{}
+Heap: 
+1->10
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+acquire(cnt)
+writeHeap(v1, (readHeap(v1)*10));
+ writeHeap(v1, (readHeap(v1)*2));
+ print readHeap(v1);
+ release(cnt)
+SymbolTable_3: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+  10
+FileTable: 
+{}
+Heap: 
+1->10
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+release(cnt)
+SymbolTable_1: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+  10
+  9
+FileTable: 
+{}
+Heap: 
+1->10
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+acquire(cnt)
+writeHeap(v1, (readHeap(v1)*10));
+ writeHeap(v1, (readHeap(v1)*2));
+ print readHeap(v1);
+ release(cnt)
+SymbolTable_3: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+  10
+  9
+FileTable: 
+{}
+Heap: 
+1->10
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 1
+ExecutionStack: 
+SymbolTable_1: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+  10
+  9
+FileTable: 
+{}
+Heap: 
+1->10
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+writeHeap(v1, (readHeap(v1)*10));
+ writeHeap(v1, (readHeap(v1)*2));
+ print readHeap(v1);
+ release(cnt)
+SymbolTable_3: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+  10
+  9
+FileTable: 
+{}
+Heap: 
+1->10
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+writeHeap(v1, (readHeap(v1)*10))
+writeHeap(v1, (readHeap(v1)*2));
+ print readHeap(v1);
+ release(cnt)
+SymbolTable_3: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+  10
+  9
+FileTable: 
+{}
+Heap: 
+1->10
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+writeHeap(v1, (readHeap(v1)*2));
+ print readHeap(v1);
+ release(cnt)
+SymbolTable_3: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+  10
+  9
+FileTable: 
+{}
+Heap: 
+1->100
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+writeHeap(v1, (readHeap(v1)*2))
+print readHeap(v1);
+ release(cnt)
+SymbolTable_3: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+  10
+  9
+FileTable: 
+{}
+Heap: 
+1->100
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+print readHeap(v1);
+ release(cnt)
+SymbolTable_3: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+  10
+  9
+FileTable: 
+{}
+Heap: 
+1->200
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+print readHeap(v1)
+release(cnt)
+SymbolTable_3: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+  10
+  9
+FileTable: 
+{}
+Heap: 
+1->200
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+release(cnt)
+SymbolTable_3: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+  10
+  9
+  200
+FileTable: 
+{}
+Heap: 
+1->200
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+
+----------------------ProgramState--------------------------------
+ID: 3
+ExecutionStack: 
+SymbolTable_3: 
+  cnt -> 1
+  v1 -> (1, int)
+Out: 
+  10
+  9
+  200
+FileTable: 
+{}
+Heap: 
+1->200
+
+SemaphoreTable: 
+model.state.SemaphoreTable@789f141d
+

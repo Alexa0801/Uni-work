@@ -1,0 +1,129 @@
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+int a
+int b;
+ a = (2+(3*5));
+ b = (a+1);
+ print b
+SymbolTable: 
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+int b;
+ a = (2+(3*5));
+ b = (a+1);
+ print b
+SymbolTable: 
+  a -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+int b
+a = (2+(3*5));
+ b = (a+1);
+ print b
+SymbolTable: 
+  a -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+a = (2+(3*5));
+ b = (a+1);
+ print b
+SymbolTable: 
+  a -> 0
+  b -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+a = (2+(3*5))
+b = (a+1);
+ print b
+SymbolTable: 
+  a -> 0
+  b -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+b = (a+1);
+ print b
+SymbolTable: 
+  a -> 17
+  b -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+b = (a+1)
+print b
+SymbolTable: 
+  a -> 17
+  b -> 0
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+print b
+SymbolTable: 
+  a -> 17
+  b -> 18
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 2
+ExecutionStack: 
+SymbolTable: 
+  a -> 17
+  b -> 18
+Out: 
+  18
+FileTable: 
+{}
+Heap: 
+
+

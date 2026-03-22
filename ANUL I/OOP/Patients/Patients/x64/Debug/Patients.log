@@ -1,0 +1,5 @@
+﻿   Qt/MSBuild: 3.4.0.1
+   Qt: 6.9.0
+  Patients.cpp
+  moc_Patients.cpp
+  Patients.vcxproj -> E:\Facultate\OOP\Patients\x64\Debug\Patients.exe

@@ -1,0 +1,18 @@
+package model.state;
+
+import model.exceptions.MyException;
+import model.value.Value;
+
+import java.util.List;
+import java.util.Map;
+
+public interface Heap {
+    Integer allocate(Value val);
+    Value read(Integer address) throws MyException;
+    void write(int address, Value val) throws MyException;
+    String toString();
+    boolean isDefined(Integer address);
+    Map<Integer, Value> safeGarbageCollector(List<Integer> addresses, Map<Integer, Value> heap);
+    void setHeap(Map<Integer, Value> heap);
+    Map<Integer, Value> getHeap();
+}

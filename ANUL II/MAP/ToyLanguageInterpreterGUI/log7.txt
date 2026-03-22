@@ -1,0 +1,133 @@
+----------------------ProgramState--------------------------------
+ID: 7
+ExecutionStack: 
+Ref(int) v
+new(v, 20);
+ print readHeap(v);
+ writeHeap(v, 30);
+ print (readHeap(v)+5)
+SymbolTable: 
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 7
+ExecutionStack: 
+new(v, 20);
+ print readHeap(v);
+ writeHeap(v, 30);
+ print (readHeap(v)+5)
+SymbolTable: 
+  v -> (0, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 7
+ExecutionStack: 
+new(v, 20)
+print readHeap(v);
+ writeHeap(v, 30);
+ print (readHeap(v)+5)
+SymbolTable: 
+  v -> (0, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+
+
+----------------------ProgramState--------------------------------
+ID: 7
+ExecutionStack: 
+print readHeap(v);
+ writeHeap(v, 30);
+ print (readHeap(v)+5)
+SymbolTable: 
+  v -> (1, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 7
+ExecutionStack: 
+print readHeap(v)
+writeHeap(v, 30);
+ print (readHeap(v)+5)
+SymbolTable: 
+  v -> (1, int)
+Out: 
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 7
+ExecutionStack: 
+writeHeap(v, 30);
+ print (readHeap(v)+5)
+SymbolTable: 
+  v -> (1, int)
+Out: 
+  20
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 7
+ExecutionStack: 
+writeHeap(v, 30)
+print (readHeap(v)+5)
+SymbolTable: 
+  v -> (1, int)
+Out: 
+  20
+FileTable: 
+{}
+Heap: 
+1->20
+
+
+----------------------ProgramState--------------------------------
+ID: 7
+ExecutionStack: 
+print (readHeap(v)+5)
+SymbolTable: 
+  v -> (1, int)
+Out: 
+  20
+FileTable: 
+{}
+Heap: 
+1->30
+
+
+----------------------ProgramState--------------------------------
+ID: 7
+ExecutionStack: 
+SymbolTable: 
+  v -> (1, int)
+Out: 
+  20
+  35
+FileTable: 
+{}
+Heap: 
+1->30
+
+

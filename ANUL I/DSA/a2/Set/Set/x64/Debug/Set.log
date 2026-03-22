@@ -1,0 +1,9 @@
+﻿  ExtendedTest.cpp
+C:\Users\Alexandra\Downloads\Set\ExtendedTest.cpp(165,20): warning C4101: 'e': unreferenced local variable
+C:\Users\Alexandra\Downloads\Set\ExtendedTest.cpp(172,20): warning C4101: 'ex': unreferenced local variable
+C:\Users\Alexandra\Downloads\Set\ExtendedTest.cpp(226,20): warning C4101: 'ex': unreferenced local variable
+C:\Users\Alexandra\Downloads\Set\ExtendedTest.cpp(233,20): warning C4101: 'ex': unreferenced local variable
+  Set.cpp
+  SetIterator.cpp
+  Generating Code...
+  Set.vcxproj -> E:\Facultate\DSA\a2\Set\x64\Debug\Set.exe
